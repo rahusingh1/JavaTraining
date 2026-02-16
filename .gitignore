@@ -1,0 +1,39 @@
+# Compiled class file
+*.class
+
+# Log file
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (WTK)
+.mtj.tmp/
+
+# Package Files #
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# virtual machine error dumps, etc.
+hs_err_pid*
+
+# Eclipse
+.metadata/
+.settings/
+.project
+.classpath
+# bin/
+# tmp/
+# ... other Eclipse-specific files can be found in the GitHub template for Eclipse
+
+# Maven
+target/
+# pom.xml.tag
+# pom.xml.next
+# release.properties
+# dependency-reduced-pom.xml
+# buildDirectory/
